@@ -1,0 +1,1 @@
+Copyright (C) 2026  Johnryzon Z. Abejero, Nguyễn Phước Thành Lâm
