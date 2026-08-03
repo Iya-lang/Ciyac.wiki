@@ -1,15 +1,7 @@
-# Welcome to the start of the Ciya Wiki! 
+# Welcome to the Ciya Wiki for contributing! 
 
-Hello, dear reader. Today, I'll start the Ciya Wiki.
-The Wiki is going to help you with the introduction of the project, help you
-navigate, and also provide further help you need. But first, let's just start with the introduction!
-
-First, before you ask about anything, we need to talk about its beginning. During the time of **2024-2025**, long before I, the author,
-first knew about GitHub, the creator of the project. Welcome to the start of the Ciya Wiki! 
-
-Hello, dear reader. Today, I'll start the Ciya Wiki.
-The Wiki is going to help you with the introduction of the project, help you
-navigate, and also provide further help you need. But first, let's just start with the introduction!
+This Wiki is should help you learn the things you need to learn about the project, help you
+navigate, and also provide further help when you neede. But first, let's just start with the introduction!
 
 ## Introduction
 
@@ -25,15 +17,12 @@ she or he. Also, after that, we created a website for Ciya here: [Click me](http
 
 So, you may first see the project and think you can't face it; it's also me when I first saw it, but
 don't need to panic, because firstly, you can see the folders; `src` is where the main code sits
-and if you want to commit to the main code, go there, and you may see the `include` folder; it's just where the 
-header sits here. If you want to commit to the header, go there. And, in the `src`, the `utils` is, you guessed it, 
-the utilities like REPL and getline, and also `lexer`, which is where the lexer sits. And
+and if you want to commit to the main code then go there. Next is the `include` folder which is where the 
+header sits. If you want to change something in the header files, go there. Inside the `src` folder, there is a subfolder named `utils` which has... you guessed it, 
+it holds utility source codes such as the REPL, getline. You may also see `lexer/`, which is where the lexer sits. And
 going back to the `include` folder, the `utils` is for the header of the utilities, the `lexer` is the lexer header, but
-what's `misc`? It's actually for the errors, like I/O errors, compiler errors, and the exit success file.
-And the main code is in:
-```bash
-src\main.c
-```
+what's `misc`? It's actually stands for miscellaneous (meaning others or etc.) like I/O errors, compiler errors, and the exit success file.
+**Note:** The main entry point is in `src/main.c`
 
 ## The August-2026 guide for how it works:
 
@@ -45,5 +34,5 @@ It'll get the command can run it, if the input doesn't equal to a known command,
 I hope the guide helps, but if you have any problems or have anything to ask,
 I'll reply in a few hours to a few days later. But please, have a good day.
 
-Author of this wiki, 
+Main author of this wiki,
 Nguyễn Phước Thành Lâm
