@@ -1,7 +1,7 @@
 # Welcome to the Ciya Wiki for contributing! 
 
-This Wiki is should help you learn the things you need to learn about the project, help you
-navigate, and also provide further help when you neede. But first, let's just start with the introduction!
+This Wiki should help you learn the things you need to learn about the project, help you
+navigate, and also provide further help when you need it. But first, let's just start with the introduction!
 
 ## Introduction
 
@@ -19,20 +19,20 @@ So, you may first see the project and think you can't face it; it's also me when
 don't need to panic, because firstly, you can see the folders; `src` is where the main code sits
 and if you want to commit to the main code then go there. Next is the `include` folder which is where the 
 header sits. If you want to change something in the header files, go there. Inside the `src` folder, there is a subfolder named `utils` which has... you guessed it, 
-it holds utility source codes such as the REPL, getline. You may also see `lexer/`, which is where the lexer sits. And
+it holds utility source code such as the REPL and getline. You may also see `lexer/`, which is where the lexer sits. And
 going back to the `include` folder, the `utils` is for the header of the utilities, the `lexer` is the lexer header, but
-what's `misc`? It's actually stands for miscellaneous (meaning others or etc.) like I/O errors, compiler errors, and the exit success file.
+what's `misc`? It actually stands for miscellaneous (meaning others or etc.), like I/O errors, compiler errors, and the exit success file.
 **Note:** The main entry point is in `src/main.c`
 
 ## The August-2026 guide for how it works:
 
 If you know the location of the files, let's understand each file. Firstly, we have the lexer; the lexer turns the code from human-readable to 
 machine-coded, or it'll turn into smaller parts like identifiers, operators, etc., and we now have a basic lexer. And also, we made the repl, which means
-It'll get the command can run it, if the input doesn't equal to a known command, it'll we rejected.
+It'll get the command and run it; if the input doesn't equal a known command, it'll we rejected.
 ## Q&A
 
 I hope the guide helps, but if you have any problems or have anything to ask,
-I'll reply in a few hours to a few days later. But please, have a good day.
+I'll reply in a few hours to a few days later. Hope you have a good day.
 
 Main author of this wiki,
 Nguyễn Phước Thành Lâm
