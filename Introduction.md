@@ -1,11 +1,11 @@
-# Welcome to the Ciya Wiki for contributing! 
+# Welcome to the Ciya Wiki! 
 
 This Wiki should help you learn the things you need to learn about the project, help you
-navigate, and also provide further help when you need it. But first, let's just start with the introduction!
+navigate, and also provide further help when you need it. But first, let's start with the introduction!
 
 ## Introduction
 
-First, before you ask about anything, we need to talk about its beginning. During the time of **2024-2025**, long before I, the author,
+First, before we discuss anything, we need to talk about the beginning. During the time of **2024-2025**, long before I, the author,
 first knew about GitHub, the creator of the project with the username: `johnryzon123` started the project `Ry1`; it's a
 `C++-based` language, and it had evolved to `Ry2`, but he realized that he was using too much AI and many heavy tools, which makes
 the project unoptimized. So he made `CRy`; now it's a `C-based` language, which I later heard about and started committing,
@@ -28,7 +28,7 @@ what's `misc`? It actually stands for miscellaneous (meaning others or etc.), li
 
 If you know the location of the files, let's understand each file. Firstly, we have the lexer; the lexer turns the code from human-readable to 
 machine-coded, or it'll turn into smaller parts like identifiers, operators, etc., and we now have a basic lexer. And also, we made the repl, which means
-It'll get the command and run it; if the input doesn't equal a known command, it'll we rejected.
+It'll get the command and run it; if the input doesn't equal a known command, it'll be rejected.
 ## Q&A
 
 I hope the guide helps, but if you have any problems or have anything to ask,
