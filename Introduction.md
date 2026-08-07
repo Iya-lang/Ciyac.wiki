@@ -1,7 +1,7 @@
 # Welcome to the Ciya Wiki! 
 
 This Wiki should help you learn the things you need to learn about the project, help you
-navigate, and also provide further help when you need it. But first, let's start with the introduction!
+navigate, and also provide further help when you need it. But first, but let's start with the introduction!
 
 ## Introduction
 
@@ -17,7 +17,7 @@ she or he. Also, after that, we created a website for Ciya here: [Click me](http
 
 So, you may first see the project and think you can't face it; it's also me when I first saw it, but
 don't need to panic, because firstly, you can see the folders; `src` is where the main code sits
-and if you want to commit to the main code then go there. Next is the `include` folder which is where the 
+and if you want to commit to the main code then go there. Next is the `include` folder, which is where the 
 header sits. If you want to change something in the header files, go there. Inside the `src` folder, there is a subfolder named `utils` which has... you guessed it, 
 it holds utility source code such as the REPL and getline. You may also see `lexer/`, which is where the lexer sits. And
 going back to the `include` folder, the `utils` is for the header of the utilities, the `lexer` is the lexer header, but
@@ -32,13 +32,13 @@ It'll get the command and run it; if the input doesn't equal a known command, it
 
 ## Where's the code? 
 
-Firstly, if you're looking for the code, then you may see two branches: `main` and `development`. And the `main` branch is the one that's
+Firstly, if you're looking for the code, you'll see two branches: `main` and `development`. And the `main` branch is the one that's
 tested and more stable, and it's where the default one is, but it's old, and the lexer is outdated. But the development one has the 
-newest feature, but it could have hidden bugs or be easy to seg fault it. You should help us with the `development` branch 
+newest feature, but it could have hidden bugs or be easy to segfault. You should help us with the `development` branch 
 even though it's a temporary branch and will be deleted after we finish the whole lexer and move to the parser. 
 
 So, if you want the most stable but outdated one, or just help us with the README, then the main branch is for you; otherwise, if you can help
-us with the development, contribute to the development. 
+us with the development, then contribute to our development. 
 
 ## Q&A
 
