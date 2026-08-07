@@ -29,10 +29,21 @@ what's `misc`? It actually stands for miscellaneous (meaning others or etc.), li
 If you know the location of the files, let's understand each file. Firstly, we have the lexer; the lexer turns the code from human-readable to 
 machine-coded, or it'll turn into smaller parts like identifiers, operators, etc., and we now have a basic lexer. And also, we made the repl, which means
 It'll get the command and run it; if the input doesn't equal a known command, it'll be rejected.
+
+##Where's the code? 
+
+Firstly, if you're looking for the code, then you may see two branches: `main` and `development`. And the `main` branch is the one that's
+tested and more stable, and it's where the default one is, but it's old, and the lexer is outdated. But the development one has the 
+newest feature, but it could have hidden bugs or be easy to seg fault it. You should help us with the `development` branch 
+even though it's a temporary branch and will be deleted after we finish the whole lexer and move to the parser. 
+
+So, if you want the most stable but outdated one, or just help us with the README, then the main is for you, else, if you can help
+us with the development, contribute to the developement. 
+
 ## Q&A
 
 I hope the guide helps, but if you have any problems or have anything to ask,
-I'll reply in a few hours to a few days later. Hope you have a good day.
+I'll reply in a few hours to a few days later. Hope you have a good day =).
 
 Main author of this wiki,
 Nguyễn Phước Thành Lâm
