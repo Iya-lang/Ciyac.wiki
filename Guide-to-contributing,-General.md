@@ -49,8 +49,8 @@ the minimalist branch is for you!
 I hope the guide helps, but if you have any problems or have anything to ask,
 I'll reply in a few hours to a few days later. Hope you have a good day =).
 
-Main author of this wiki and contributor,
-Nguyễn Phước Thành Lâm
-
 The original creator, 
 Johnryzon Z. Abejero
+
+Contributor:
+ * Nguyễn Phước Thành Lâm
