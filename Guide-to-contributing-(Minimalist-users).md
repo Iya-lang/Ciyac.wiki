@@ -25,16 +25,16 @@ $ git add . # Adds the local changes to git's metadata
 $ git commit -m "<commit_message>" # Make sure to replace "<commit_message>" by your real message
 ```
 
-Then you apply permissions to a script names `mergeto_main.sh`:
+Then you apply permissions to a script names `mergeto_dev.sh`:
 
 ```bash
-$ chmod +x ./scripts/mergeto_main.sh
+$ chmod +x ./scripts/mergeto_dev.sh
 ```
 
 And run it to merge your local changes directly into main(the script may update to merge into the development branch instead of main):
 
 ```bash
-$ ./scripts/mergeto_main.sh
+$ ./scripts/mergeto_dev.sh
 ```
 
 That's all, I hope it helped
