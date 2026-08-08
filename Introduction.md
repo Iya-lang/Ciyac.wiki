@@ -34,13 +34,15 @@ It'll get the command and run it; if the input doesn't equal a known command, it
 
 ## Where's the code? 
 
-Firstly, if you're looking for the code, you'll see two branches: `main` and `development`. And the `main` branch is the one that's
+Firstly, if you're looking for the code, you'll see three branches: `main`, `development`, and `minimalist`. And the `main` branch is the one that's
 tested and more stable, and it's where the default one is, but it's old, and the lexer is outdated. But the development one has the 
-newest feature, but it could have hidden bugs or be easy to segfault. You should help us with the `development` branch 
+newest feature, but it could have hidden bugs or be easy to segfault. And the minimalist has
+a little fewer files and folders. You should help us with the `development` branch 
 even though it's a temporary branch and will be deleted after we finish the whole lexer and move to the parser. 
 
 So, if you want the most stable but outdated one, or just help us with the README, then the main branch is for you; otherwise, if you can help
-us with the development, then contribute to our development. 
+us with the development, then contribute to our development, or otherwise, if you're a minimalist developer who want to help us, then
+the minimalist branch is for you!
 
 ## Q&A
 
