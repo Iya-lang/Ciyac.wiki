@@ -1,6 +1,8 @@
 # Introduction
 
-In this project, there are 3 branches serving different purposes. The main branch is where the current version's tested and proven bug-free and serves as stable. Where as the other 2 branches are used for developing the application. When you have modern IDEs, I prefer going to the development branch but if you use a traditional code editor such as neovim then It is highly recommended to use the minimalist branch.
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/8b5c31b0-373e-4d8f-8345-559cf20b9867" />
+
+In this project, 3 branches are serving different purposes. The main branch is where the current version's tested and proven bug-free and serves as stable. Where as the other 2 branches are used for developing the application. When you have modern IDEs, I prefer going to the development branch but if you use a traditional code editor such as neovim then It is highly recommended to use the minimalist branch.
 
 In this page, you are expected to learn on how to develop in the minimalist branch.
 
