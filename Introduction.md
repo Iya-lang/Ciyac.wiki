@@ -1,5 +1,7 @@
 # Welcome to the Ciya Wiki! 
 
+<img width="500" height="500" alt="ciya-logo-wiki" src="https://github.com/user-attachments/assets/54b76216-c7fe-4b3a-b91e-0d55f16c07a2" />
+
 This Wiki should help you learn the things you need to learn about the project, help you
 navigate, and also provide further help when you need it. But first, but let's start with the introduction!
 
