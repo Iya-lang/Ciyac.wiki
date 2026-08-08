@@ -27,7 +27,7 @@ $ git add . # Adds the local changes to git's metadata
 $ git commit -m "<commit_message>" # Make sure to replace "<commit_message>" by your real message
 ```
 
-Then you apply permissions to a script names `mergeto_dev.sh`:
+Then you apply permissions to a script named `mergeto_dev.sh`:
 
 ```bash
 $ chmod +x ./scripts/mergeto_dev.sh
@@ -39,4 +39,15 @@ And run it to merge your local changes directly into main(the script may update 
 $ ./scripts/mergeto_dev.sh
 ```
 
-That's all, I hope it helped
+## The video
+
+If you don't understand much, here's a video tutorial for you to follow:
+
+https://github.com/user-attachments/assets/9b695f81-7bea-4c0e-a84e-0fe9cfc1ab42
+
+If you have any problems, please tell me in discussions; we'll answer them in a span of hours to days
+
+The original creator, Johnryzon Z. Abejero
+
+Contributor:
+ * Nguyễn Phước Thành Lâm 
