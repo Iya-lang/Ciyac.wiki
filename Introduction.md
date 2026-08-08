@@ -3,7 +3,7 @@
 <img width="500" height="500" alt="ciya-logo-wiki" src="https://github.com/user-attachments/assets/54b76216-c7fe-4b3a-b91e-0d55f16c07a2" />
 
 This Wiki should help you learn the things you need to learn about the project, help you
-navigate, and also provide further help when you need it. But first, but let's start with the introduction!
+navigate, and also provide further help when you need it. But first, let's start with the introduction!
 
 ## Introduction
 
@@ -15,13 +15,13 @@ and after some time of talking, we talked about a new language. And on the 22nd 
 `Ciya` is designed for speed and is a successor to the past CRy; also, the name Ciya came from the Tagalog word Siya, meaning
 she or he. Also, after that, we created a website for Ciya here: [Click me](https://ciya-vm.github.io/) using simple HTML and CSS.
 
-## The August-2026 guide for location of files and folders:
+## The August-2026 guide for location of files and folders (On the default or main branch code):
 
 So, you may first see the project and think you can't face it; it's also me when I first saw it, but
 don't need to panic, because firstly, you can see the folders; `src` is where the main code sits
 and if you want to commit to the main code then go there. Next is the `include` folder, which is where the 
 header sits. If you want to change something in the header files, go there. Inside the `src` folder, there is a subfolder named `utils` which has... you guessed it, 
-it holds utility source code such as the REPL and getline. You may also see `lexer/`, which is where the lexer sits. And
+it holds utility source code such as the REPL and getline. You may also see `lexer/`, where the lexer lives. And
 going back to the `include` folder, the `utils` is for the header of the utilities, the `lexer` is the lexer header, but
 what's `misc`? It actually stands for miscellaneous (meaning others or etc.), like I/O errors, compiler errors, and the exit success file.
 **Note:** The main entry point is in `src/main.c`
@@ -41,7 +41,7 @@ a little fewer files and folders. You should help us with the `development` bran
 even though it's a temporary branch and will be deleted after we finish the whole lexer and move to the parser. 
 
 So, if you want the most stable but outdated one, or just help us with the README, then the main branch is for you; otherwise, if you can help
-us with the development, then contribute to our development, or otherwise, if you're a minimalist developer who want to help us, then
+us with the development, then contribute to our development, or otherwise, if you're a minimalist developer who wants to help us, then
 the minimalist branch is for you!
 
 ## Q&A
@@ -49,5 +49,8 @@ the minimalist branch is for you!
 I hope the guide helps, but if you have any problems or have anything to ask,
 I'll reply in a few hours to a few days later. Hope you have a good day =).
 
-Main author of this wiki,
+Main author of this wiki and contributor,
 Nguyễn Phước Thành Lâm
+
+The original creator, 
+Johnryzon Z. Abejero
