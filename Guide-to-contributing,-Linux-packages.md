@@ -7,7 +7,7 @@ takes a really long time, but it's only true if you're doing it the manual way. 
 little time as possible. You need a tool, or what I use: **FPM** (aka. Effing Package Management). It's a tool to easily create
 packages more easily and faster.
 
-## Guide:
+## Guide for making:
 If you already have fpm, then congrats! But before that, double-check everything first by typing this command:
 
 ```bash
@@ -30,6 +30,35 @@ fpm -s dir -t <package name> -n ciya-linux -v <version> /path/to/local/file=/usr
 
 If the package name is not supported. You may need to find it from the official website of the distro or just
 fact-check it yourself.
+
+But if you want to support all distros, this is the way to make a tarball:
+
+```bash
+tar -czvf archive_name.tar.gz /path/to/file_or_directory
+```
+
+That's all for the guide to making a package!
+
+## Guide for getting:
+
+Now, you know how to make a Linux package. This is an introduction to how to get the files. I recommend you  
+use a tarball (tar.gz) as it's more supported and universal across Linux distros. You can read the README for an introduction. 
+But here's how. You don't have to use wget, but you can just manually download it, and here's the command to extract the file
+
+```bash
+tar -xvzf tar_file.tar.gz /path/to/destination
+```
+
+Then, if you try to run the binary, it might not work, so we have to do the command:
+
+```bash
+chmod +x <binary file>
+```
+
+And, lastly, run it, and you're done. But to run it, it's simple; here's the command:
+```bash
+./<binary file>
+```
 
 ## Q&A
 
