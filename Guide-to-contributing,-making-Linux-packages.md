@@ -4,8 +4,11 @@
 
 Welcome to Ciya Wiki. Today, we'll learn about turning the binary into packages. Many people think turning it into a package
 takes a really long time, but it's only true if you're doing it the manual way. But if you need to ship it in as
-little time as possible. You need a tool, or what I use: **FPM** (aka. Effing Package Management). So, if you already
-have fpm, then congrats! But to double-check, type this (optional, but important):
+little time as possible. You need a tool, or what I use: **FPM** (aka. Effing Package Management). It's a tool to easily create
+packages more easily and faster.
+
+## Guide:
+If you already have fpm, then congrats! But before that, double-check everything first by typing this command:
 
 ```bash
 fpm --version
@@ -30,7 +33,8 @@ fact-check it yourself.
 
 ## Q&A
 
-I hope the guide helps, but if you have any problems or have anything to ask, I'll reply in a few hours to a few days later. Hope you have a good day =).
+I hope the guide helps, but if you have any problems or have anything to ask, I'll reply in a few hours to a few days later. 
+But, hope you have a good day =).
 
 The original creator, Johnryzon Z. Abejero
 
