@@ -1,10 +1,12 @@
 When you are a maintainer or even admin, you shouldn't just randomly click-post a version like that. You will have to follow some specific requirements on versioning.
 
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/3ae27c46-7f48-4d1b-948f-514838a2f0c5" />
+
 # How do I make a release right?
 As I said, you don't just post the release right away following the numerical order of the decimals. What I mean is using something like:
 `0.0.1 -> 0.0.2 -> 0.0.3 -> 0.0.4 -> 0.0.5 -> 0.0.6 -> 0.0.7 -> 0.0.8 -> 0.0.9 -> 0.1.0`
 
-When you do that style, it's kinda confusing to look but it's more common sense. Haven't you notice some popular software versions reaching something like `v1.90.15`? They actually use a software versioning rule called **Semantic Versioning**, some softwares use the date or labels like `-alpha` though.
+When you do that style, it's kinda confusing to look but it's more common sense. Haven't you noticed some popular software versions reaching something like `v1.90.15`? They actually use a software versioning rule called **Semantic Versioning**. Some software uses the date or labels like `-alpha` though.
 
 ## Using Semantic Versioning
 To use this method, you change some specific digits on the release.
