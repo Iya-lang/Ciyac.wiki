@@ -28,4 +28,8 @@ Then you change the very first digit and change all of the other digits into `0`
 # Why this kind of versioning?
 I chose to use this kind of versioning since the change could be recognizable instantly. If you look at the version `v0.1.0` and the program is using that "common-sense" method, you'll have to browse the releases and look for a description to see what changed. In this method, instead of looking to the releases page, you just instantly know what changed.
 
+# The most preferred release:
+It may depend on what you wanted or needed, but it's really divided now, as one of the contributors wanted a rolling release (or Nguyễn Phước Thành Lâm, username: phuocthanhlamnguyen-gif), but the author of this repo (johnryzon123) wanted a stable release. If you want to participate, here's the
+place for you to vote: #23 
+
 Author of this page: Johnryzon Z. Abejero (johnryzon123)
