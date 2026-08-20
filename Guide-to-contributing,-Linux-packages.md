@@ -43,26 +43,40 @@ That's all for the guide to making a package!
 
 Now, you know how to make a Linux package. This is an introduction to how to get the files. I recommend you  
 use a tarball (tar.gz) as it's more supported and universal across Linux distros. You can read the README for an introduction. 
-But here's how. You don't have to use wget, but you can just manually download it, and here's the command to extract the file
+But here's how. You don't have to use wget or curl, and you can just manually download it. Here's the command to extract the file:
 
+First, get the file: 
 ```bash
-tar -xvzf tar_file.tar.gz /path/to/destination
+curl -o ciya.tar.gz -L https://github.com/Ciya-VM/Ciya/archive/refs/tags/v0.0.3.tar.gz # This is to grab the file
 ```
 
-Then, if you try to run the binary, it might not work, so we have to do the command:
+Then, extract it:
+```bash
+tar -xvzf tar_file.tar.gz /path/to/destination # An old way of extracting files
+```
+
+Then, if you try to run the binary, it might not work, so we have to run the command:
 
 ```bash
 chmod +x <binary file>
 ```
 
-And, lastly, run it, and you're done. But to run it, it's simple; here's the command:
+And, lastly, run it; you're done. But to run it, it's simple; here's the command:
 ```bash
 ./<binary file>
 ```
 
+But you can do lots of ways, actually, and well, I don't blame you, and here's an example(on Debian):
+
+```bash
+curl -o ciya.deb -L https://github.com/Ciya-VM/Ciya/releases/download/v0.0.3/ciya-linux_0.0.3_amd64.deb
+sudo apt install ciya.deb
+ciya
+```
+
 ## Q&A
 
-I hope the guide helps, but if you have any problems or have anything to ask, I'll reply in a few hours to a few days later. 
+I hope the guide helps, but if you have any problems or questions, I'll reply in a few hours to a few days. 
 But, hope you have a good day =).
 
 The original creator, Johnryzon Z. Abejero
