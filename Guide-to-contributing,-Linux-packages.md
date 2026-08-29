@@ -7,7 +7,7 @@ takes a really long time, but it's only true if you're doing it the manual way. 
 little time as possible. You need a tool, or what I use: **FPM** (aka. Effing Package Management). It's a tool to easily create
 packages more easily and faster.
 
-## Guide for making:
+## Guide for making packages using FPM:
 If you already have fpm, then congrats! But before that, double-check everything first by typing this command:
 
 ```bash
@@ -37,11 +37,45 @@ But if you want to support all distros, this is the way to make a tarball:
 tar -czvf archive_name.tar.gz /path/to/file_or_directory
 ```
 
+Note:
+* When making the package, use usr/bin, not your personal one; stuff will happen
+* I recommend use Docker file to test it else if it fail, then stuff will also happen
+
 That's all for the guide to making a package!
+
+## Guide for making packages using nFPM:
+
+If you don't want to be in the gem ecosystem, or may have opted out for some reason, you can use
+nFPM. nFPM is an alternative to FPM, and first install and use brew:
+
+```bash
+brew install nfpm
+```
+Secondly, check if installed:
+
+```bash
+nfpm --version
+```
+
+If it has an output like v2.47.0, then you can proceed; else, you can't and may need to check brew or 
+redo the installation. 
+
+Write a YAML script, but we had already written it, so you don't have to.
+
+And lastly, create a package out of it, example suing debian packages:
+
+```bash
+nfpm package --config nfpm.yaml --target ciya.deb
+```
+
+Note: 
+ * It'll be much harder to use nFPM, so I recommend using FPM to save time
+ * Instead of using brew, you can actually use go and more ways, but I think brew is the most time-saving
+ * Test the file using docker or a spare VM, else it may fail
 
 ## Guide for getting:
 
-Now, you know how to make a Linux package. This is an introduction to how to get the files. I recommend you  
+Now, you know how to make a Linux package. This is an introduction to obtaining the files. I recommend you  
 use a tarball (tar.gz) as it's more supported and universal across Linux distros. You can read the README for an introduction. 
 But here's how. You don't have to use wget or curl, and you can just manually download it. Here's the command to extract the file:
 
