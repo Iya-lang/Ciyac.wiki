@@ -15,7 +15,7 @@ and after some time of talking, we talked about a new language. And on the 22nd 
 `Ciya` is designed for speed and is a successor to the past CRy; also, the name Ciya came from the Tagalog word Siya, meaning
 she or he. Also, after that, we created a website for Ciya here: [Click me](https://ciya-vm.github.io/) using simple HTML and CSS.
 
-## The August-2026 guide for location of files and folders (On the default or main branch code):
+## The guide for location of files and folders (On the default or main branch code):
 
 So, you may first see the project and think you can't face it; it's also me when I first saw it, but
 don't need to panic, because firstly, you can see the folders; `src` is where the main code sits
@@ -26,7 +26,7 @@ going back to the `include` folder, the `utils` is for the header of the utiliti
 what's `misc`? It actually stands for miscellaneous (meaning others or etc.), like I/O errors, compiler errors, and the exit success file.
 **Note:** The main entry point is in `src/main.c`
 
-## The August-2026 guide for how it works:
+## The guide for how it works:
 
 If you know the location of the files, let's understand each file. Firstly, we have the lexer; the lexer turns the code from human-readable to 
 machine-coded, or it'll turn into smaller parts like identifiers, operators, etc., and we now have a basic lexer. And also, we made the repl, which means
