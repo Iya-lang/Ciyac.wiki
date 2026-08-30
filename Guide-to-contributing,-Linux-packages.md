@@ -70,8 +70,8 @@ nfpm package --config nfpm.yaml --target ciya.deb
 
 Note: 
  * It'll be much harder to use nFPM, so I recommend using FPM to save time
- * Instead of using brew, you can actually use go and more ways, but I think brew is the most time-saving
- * Test the file using docker or a spare VM, else it may fail
+ * Instead of using brew, you can actually use go (go install github.com/goreleaser/nfpm/v2/cmd/nfpm@latest) and more ways, but I think brew is the most time-saving
+ * Test the file using Docker or a spare VM; it may fail
 
 ## Guide for getting:
 
@@ -100,7 +100,7 @@ And, lastly, run it; you're done. But to run it, it's simple; here's the command
 ./<binary file>
 ```
 
-But you can do lots of ways, actually, and well, I don't blame you, and here's an example(on Debian):
+But you can do lots of ways, actually, and well, I don't blame you, and here's an example (on Debian):
 
 ```bash
 curl -o ciya.deb -L https://github.com/Ciya-VM/Ciya/releases/download/v0.0.3/ciya-linux_0.0.3_amd64.deb
