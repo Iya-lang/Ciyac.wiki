@@ -1,5 +1,7 @@
 # Introduction
 
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/32641ffc-b8cf-40a2-b136-2d24293458af" />
+
 As you may know, building code is important to test for bugs or to ship the code to the public. But for 
 people who may not use tools like CMake, here's the way to build code. And the example will be based from Ciyac.
 
