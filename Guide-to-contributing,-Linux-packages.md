@@ -2,10 +2,17 @@
 
 <img width="500" height="500" alt="ciya-logo-wiki" src="https://github.com/user-attachments/assets/cea15fa0-c6de-447f-b79e-aab8de82c565" />
 
-Welcome to Ciya Wiki. Today, we'll learn about turning the binary into packages. Many people think turning it into a package
+Welcome to Ciya Wiki. Today, we'll learn how to turn the binary into packages. Many people think turning it into a package
 takes a really long time, but it's only true if you're doing it the manual way. But if you need to ship it in as
 little time as possible. You need a tool, or what I use: **FPM** (aka. Effing Package Management). It's a tool to easily create
 packages more easily and faster.
+
+But to get the packages, you first need curl (or wget) to access the file and to install it, depending on the distro
+that you're using, you may need to change the package name here or the way you install it, but here's the Ubuntu one:
+
+```bash
+sudo apt update && sudo apt install curl
+```
 
 ## Guide for making packages using FPM:
 If you already have fpm, then congrats! But before that, double-check everything first by typing this command:
@@ -38,8 +45,8 @@ tar -czvf archive_name.tar.gz /path/to/file_or_directory
 ```
 
 Note:
-* When making the package, use usr/bin, not your personal one; stuff will happen
-* I recommend use Docker file to test it else if it fail, then stuff will also happen
+* When making the package, use usr/bin, not your personal one; or stuff will happen
+* I recommend using a Dockerfile to test it; otherwise, if it fails, please check for bugs and report to us
 
 That's all for the guide to making a package!
 
@@ -62,10 +69,10 @@ redo the installation.
 
 Write a YAML script, but we had already written it, so you don't have to.
 
-And lastly, create a package out of it, example suing debian packages:
+And lastly, create a package out of it, for example using Debian packages:
 
 ```bash
-nfpm package --config nfpm.yaml --target ciya.deb
+nfpm package --config nfpm.yaml --target ciya.deb 
 ```
 
 Note: 
@@ -73,7 +80,7 @@ Note:
  * Instead of using brew, you can actually use go (go install github.com/goreleaser/nfpm/v2/cmd/nfpm@latest) and more ways, but I think brew is the most time-saving
  * Test the file using Docker or a spare VM; it may fail
 
-## Guide for getting:
+## Guide for getting the packages:
 
 Now, you know how to make a Linux package. This is an introduction to obtaining the files. I recommend you  
 use a tarball (tar.gz) as it's more supported and universal across Linux distros. You can read the README for an introduction. 
