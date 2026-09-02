@@ -23,7 +23,7 @@ brew install cmake
 
 ### On Linux:
 ```bash
-wget https://cmake.org/files/v4.1/cmake-4.1.3-linux-x86_64.tar.gz
+wget https://cmake.org/files/v4.1/cmake-4.1.3-linux-x86_64.tar.gz 
 sudo tar --strip-components=1 -xzf cmake-4.1.3-linux-x86_64.tar.gz -C /usr/local # user/local is an example; change it if you want
 ```
 
@@ -34,7 +34,7 @@ CMakeLists.txt, but Ciyac already has the CMake list, so you don't have to worry
 
 Now, after you write the CMakeLists.txt, you just need to type:
 ```bash
-cmake -S . -B build 
+cmake -S . -B build # you can type: "cmake -B build"
 cmake --build build
 ```
 
