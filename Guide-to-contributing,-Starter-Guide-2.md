@@ -26,12 +26,6 @@ going back to the `include` folder, the `utils` is for the header of the utiliti
 what's `misc`? It actually stands for miscellaneous (meaning others or etc.), like I/O errors, compiler errors, and the exit success file.
 **Note:** The main entry point is in `src/main.c`
 
-## The guide for how it works:
-
-If you know the location of the files, let's understand each file. Firstly, we have the lexer; the lexer turns the code from human-readable to 
-machine-coded, or it'll turn into smaller parts like identifiers, operators, etc., and we now have a basic lexer. And also, we made the repl, which means
-It'll get the command and run it; if the input doesn't equal a known command, it'll be rejected.
-
 ## Where's the code? 
 
 Firstly, if you're looking for the code, you'll see three branches: `main` and `development`. And the `main` branch is the one that's
