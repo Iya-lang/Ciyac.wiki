@@ -24,11 +24,17 @@ For example, the version `0.0.1` turns into `0.1.0` because of the feature
 _________________________________________________
 
 For major changes that break the current programs that is based on the previous version.
-Don't understand? Let's say that a script is using the old current keyword to output something (out) but you changed it into `say` so the script doesn't work anymore.
+Don't understand? Let's say that a script is using the old current keyword to output something (out), but you changed it to `say` so the script doesn't work anymore.
 Then you change the very first digit and change all of the other digits into `0`
 
 # Why this kind of versioning?
-I chose to use this kind of versioning since the change could be recognizable instantly. If you look at the version `v0.1.0` and the program is using that "common-sense" method, you'll have to browse the releases and look for a description to see what changed. In this method, instead of looking to the releases page, you just instantly know what changed.
+I chose to use this kind of versioning since the change could be recognized instantly. If you look at the version `v0.1.0` and the program is using that "common-sense" method, you'll have to browse the releases and look for a description to see what changed. In this method, instead of looking at the releases page, you instantly know what changed.
 
+_________________________________________________
+
+## What type of release should I use:
+
+We use the stable release, as we can have more time adding stuff and less risk of having bad code. So please
+use the **point** release please.
 
 Author of this page: Johnryzon Z. Abejero (johnryzon123)
