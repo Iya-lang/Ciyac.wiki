@@ -21,7 +21,7 @@ If you already have fpm, then congrats! But before that, double-check everything
 fpm --version
 ```
 
-If it prints out a version like my current one: `1.17.0` then you're good to go. Otherwise, if it doesn't have it or gives you an error, then type:
+If it prints out a version like my current one, `1.17.0` then you're good to go. Otherwise, if it doesn't have it or gives you an error, then type:
 
 ```bash
 gem install fpm
@@ -64,7 +64,7 @@ Secondly, check if installed:
 nfpm --version
 ```
 
-If it has an output like v2.47.0, then you can proceed; else, you can't and may need to check brew or 
+If it has an output like v2.47.0, then you can proceed; otherwise, you can't and may need to check brew or 
 redo the installation. 
 
 Write a YAML script, but we had already written it, so you don't have to.
@@ -77,7 +77,7 @@ nfpm package --config nfpm.yaml --target ciya.deb
 
 Note: 
  * It'll be much harder to use nFPM, so I recommend using FPM to save time
- * Instead of using brew, you can actually use go (go install github.com/goreleaser/nfpm/v2/cmd/nfpm@latest) and more ways, but I think brew is the most time-saving
+ * Instead of using brew, you can actually use go (`go install github.com/goreleaser/nfpm/v2/cmd/nfpm@latest`) and more ways, but I think brew is the most time-saving
  * Test the file using Docker or a spare VM; it may fail
 
 ## Guide for getting the packages:
