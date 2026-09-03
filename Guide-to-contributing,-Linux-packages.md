@@ -8,10 +8,17 @@ little time as possible. You need a tool, or what I use: **FPM** (aka. Effing Pa
 packages more easily and faster.
 
 But to get the packages, you first need curl (or wget) to access the file and to install it, depending on the distro
-that you're using, you may need to change the package name here or the way you install it, but here's the Ubuntu one:
+that you're using, you may need to change the package name here or the way you install it, 
+but here's the Ubuntu one:
 
 ```bash
 sudo apt update && sudo apt install curl
+```
+
+RHEL one:
+```bash
+sudo dnf install curl # On morden RHEL version
+sudo yum install curl # On older RHEL version
 ```
 
 ## Guide for making packages using FPM:
