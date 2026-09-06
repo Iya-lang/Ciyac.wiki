@@ -17,7 +17,7 @@ winget install Kitware.CMake
 
 ### On macOS:
 ```bash
-/bin/bash -c "$(curl -fsSL https://githubusercontent.com)"  # To if have no brew installed
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"  # To if have no brew installed
 brew install cmake
 ```
 
