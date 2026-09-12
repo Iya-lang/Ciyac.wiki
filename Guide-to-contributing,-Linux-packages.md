@@ -71,7 +71,7 @@ Secondly, check if installed:
 nfpm --version
 ```
 
-If it has an output like v2.47.0, then you can proceed; otherwise, you can't and may need to check brew or 
+If it has an output like `v2.47.0`, then you can proceed; otherwise, you can't and may need to check brew or 
 redo the installation. 
 
 Write a YAML script, but we had already written it, so you don't have to.
