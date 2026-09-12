@@ -23,8 +23,8 @@ brew install cmake
 
 ### On Linux:
 ```bash
-wget https://cmake.org/files/v4.1/cmake-4.1.3-linux-x86_64.tar.gz 
-sudo tar --strip-components=1 -xzf cmake-4.1.3-linux-x86_64.tar.gz -C /usr/local # user/local is an example; change it if you want
+# Example: Ubuntu
+sudo apt install cmake # It's that easy, no need for long commands
 ```
 
 ## Building code
@@ -36,6 +36,13 @@ Now, after you write the CMakeLists.txt, you just need to type:
 ```bash
 cmake -S . -B build # you can type: "cmake -B build"
 cmake --build build
+```
+
+But if you wanna debug things like using gdb, you may run:
+```bash
+cmake -B build -DCMAKE_BUILD_TYPE=Debug
+cmake --build build
+gdb build/ciya # may replace it with correct path
 ```
 
 And lastly, it'll be different between OS, but for Linux, run:
