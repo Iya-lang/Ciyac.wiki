@@ -80,7 +80,7 @@ Write a YAML script, but we had already written it, so you don't have to.
 And lastly, create a package out of it, for example using Debian packages:
 
 ```bash
-nfpm package --config nfpm.yaml --target ciya.deb 
+nfpm package --config config/nfpm.yaml --target ciya.deb 
 ```
 
 Note: 
