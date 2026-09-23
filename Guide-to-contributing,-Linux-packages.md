@@ -63,6 +63,7 @@ If you don't want to be in the gem ecosystem, or may have opted out for some rea
 nFPM. nFPM is an alternative to FPM, and first install and use brew:
 
 ```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" # If you don't have brew yet
 brew install nfpm
 ```
 Secondly, check if installed:
